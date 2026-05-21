@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+*.log
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data
+workout-logs.json
+*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
